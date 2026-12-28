@@ -311,4 +311,11 @@
 #   memory.semantic/episodic, swarm y orchestration.timeout_seconds pasan a aplicarse;
 #   un agente del appliance que los declare cambia de comportamiento (ver CHANGELOG del
 #   core, 0.71.0, bloque Breaking). El boot gate es la red final.
-ASTROMESH_REF=v0.71.0
+# v0.77.0 (node 0.1.10): sube del v0.71.0. Sin dependencias base nuevas entre v0.71.0 y
+#   v0.77.0. En el medio entran headers del provider OpenAI-compatible, origen humano/agente,
+#   tools type: a2a (extra opcional; sin el extra el agente queda en draft), source: shockfront
+#   y memory.shared. Un agente del appliance que declare esas secciones cambia de
+#   comportamiento. Verificado antes de pinear: pip install astromesh==0.77.0 importa
+#   astromesh.api.main, y tests/test_slim_install.py pasa 7/7 en el tag v0.77.0. El boot
+#   gate de este repo es la red final. Tag resolvable on origin.
+ASTROMESH_REF=v0.77.0
